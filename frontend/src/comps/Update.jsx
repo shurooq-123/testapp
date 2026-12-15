@@ -61,7 +61,7 @@ export default function Update() {
                 price,
                 digital
             }
-            const myResult = await axios.put("http://localhost:3005/update/" + isbn, updateBook)
+            const myResult = await axios.put("https://testapp-server-eiq3.onrender.com/update/" + isbn, updateBook)
             setServerMsg(myResult.data)
 
         } catch (err) {
